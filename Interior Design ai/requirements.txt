@@ -1,0 +1,28 @@
+streamlit>=1.37.0
+
+# AI Image Generation
+diffusers>=0.30.0
+transformers>=4.43.0
+accelerate>=0.33.0
+huggingface-hub>=0.24.0
+safetensors>=0.4.3
+
+# PyTorch
+torch
+torchvision
+
+# Image Processing
+Pillow>=10.4.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.4
+
+# Utilities
+requests>=2.32.3
+python-dotenv>=1.0.1
+pandas>=2.2.2
+
+# Optional ML
+scikit-learn>=1.5.1
+
+# Progress
+tqdm>=4.66.5
